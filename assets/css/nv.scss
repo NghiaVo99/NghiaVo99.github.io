@@ -1384,6 +1384,6 @@ pre {
   }
   .page-wrap--wide .page-main { max-width: none; }
   .page-wrap--wide .page-head { max-width: none; }
-  .page-wrap--wide .page-head__lede { max-width: none; }
+  .page-wrap--wide .page-head__lede { max-width: none; text-align: justify; hyphens: auto; }
   .page-wrap--wide .quotes { grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); max-width: 82rem; }
 }
