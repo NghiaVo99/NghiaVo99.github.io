@@ -7,6 +7,7 @@ layout: nv-base
       {% if page.kicker_url %}<p class="page-head__back"><a href="{{ page.kicker_url | relative_url }}">{{ page.kicker }}</a></p>{% endif %}
       <h1 class="page-head__title">{{ page.title }}</h1>
       {% if page.lede %}<p class="page-head__lede">{{ page.lede }}</p>{% endif %}
+      {% for para in page.lede_more %}<p class="page-head__lede page-head__lede--more">{{ para }}</p>{% endfor %}
     </header>
 
     {% include nv-rail.html %}
